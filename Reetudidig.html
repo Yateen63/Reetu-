@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Reetu – Raksha Bandhan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=Pacifico&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      background: url('https://i.postimg.cc/7LFnc52s/In-Shot-20250809-073214807.jpg') no-repeat center center fixed;
+      background-size: cover;
+      font-family: 'Dancing Script', cursive;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+      flex-direction: column;
+    }
+
+    .heart {
+      font-size: 100px;
+      cursor: pointer;
+      animation: pulse 2s infinite;
+      transition: transform 0.3s;
+      z-index: 1;
+    }
+
+    .heart:hover {
+      transform: scale(1.2);
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.1); opacity: 0.7; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    .name {
+      font-size: 36px;
+      color: #ff4f8b;
+      margin-top: 10px;
+      font-family: 'Pacifico', cursive;
+      z-index: 1;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+    }
+
+    .message-box {
+      display: none;
+      background: rgba(255,255,255,0.85);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+      margin-top: 40px;
+      text-align: center;
+      max-width: 500px;
+      font-size: 22px;
+      color: #333;
+      animation: fadeIn 1s ease-in-out forwards;
+      z-index: 1;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="heart" onclick="showMessage()">🩷</div>
+  <div class="name">For my Reetu didi</div>
+
+  <div id="message" class="message-box">
+    Tere bina Rakhi adhoori lagti hai... <br>
+    Tu door hai, lekin dil ke itne kareeb ki har yaad mein tu hoti hai.
+    agar tere sath koi nhi hoga to 
+    me hun na sirf apke liye apna<br><br>
+    Happy Raksha Bandhan Reetu didu g🎁💫
+  </div>
+
+  <audio id="chime" src="https://files.catbox.moe/wp76lp.mp3" preload="auto" loop></audio>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").style.display = "block";
+      document.getElementById("chime").play();
+    }
+  </script>
+
+</body>
+</html>
